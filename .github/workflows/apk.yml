@@ -9,8 +9,8 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
-      - run: unzip TatApp.zip && cd TatApp && gradle assembleDebug
+      - run: unzip TatApp(1).zip && cd TatApp && gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: TatApp-apk
-          path: TatApp/app/build/outputs/apk/debug/app-debug.apk
+          path: TatApp/app/build/outputs/apk/debug/tatapp.apk
